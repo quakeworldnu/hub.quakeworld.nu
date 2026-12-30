@@ -575,3 +575,4 @@ export function getGeneralAssets(): FteAssets {
 
   return assets;
 }
+
