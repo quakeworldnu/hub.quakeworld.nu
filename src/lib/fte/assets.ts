@@ -4,7 +4,7 @@ import type { FteAssets } from "./types";
 // fte build (vikpe/fteqw ci artifacts: engine + hub addon), one <date>-<shorthash> dir per build.
 // older builds stay in place for cached/third-party versions of the hub
 const FTE_BUILD_URL =
-  "https://assets.quake.world/qworld/fte/2026-12-30-a7d1131";
+  "https://assets.quake.world/qworld/fte/2026-12-31-2b57e34";
 
 export function getFteBuildUrl(file: "ftewebgl.js" | "csaddon.dat"): string {
   return `${FTE_BUILD_URL}/${file}`;
